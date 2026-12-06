@@ -24,7 +24,7 @@ This project solves that benchmarking problem through a three-part engineered so
   * **Eve Panel:** `IL-1RA` ($F = 5.30, p = 0.0018, \eta^2 = 0.602$), `LIF` ($F = 3.12, p = 0.0241, \eta^2 = 0.471$), and `IL-3` ($F = 2.78, p = 0.0376, \eta^2 = 0.443$).
 * **Naive Baseline vs. Optimized Pipeline:**
   * **Longitudinal Error Reduction:** Modeling discrete mission timepoints reduces prediction RMSE by **35.6%** for `GLUCOSE` (`15.93` $\rightarrow$ `10.26 mg/dL`) and **36.9%** for `IL-1RA` (`8.09` $\rightarrow$ `5.10 pg/mL`) compared to a constant grand-mean baseline ($R^2 = 0.00$).
-  * **Cross-Cohort Stress Equivalence (`R+1` Post-Landing):** In joint PCA space (`PC1 = 39.20%`, `PC2 = 28.44%`), the Inspiration4 `R+1` centroid `(+0.459, -0.357)`—driven by an acute post-landing glucose spike ($Z = +1.058$) aligns most closely with **Canoe Sprint** ($d = 0.294$), **Football** ($d = 0.386$), and **Cycling** ($d = 0.523$), representing a **78.2% distance reduction** compared to the uninformed 20-sport average ($d = 1.348$).
+  * **Cross-Cohort Stress Equivalence (`R+1` Post-Landing):** In joint PCA space (`PC1 = 39.20%`, `PC2 = 28.44%`), the Inspiration4 `R+1` centroid `(+0.459, -0.357)` driven by an acute post-landing glucose spike ($Z = +1.058$) aligns most closely with **Canoe Sprint** ($d = 0.294$), **Football** ($d = 0.386$), and **Cycling** ($d = 0.523$), representing a **78.2% distance reduction** compared to the uninformed 20-sport average ($d = 1.348$).
 
 ---
 
