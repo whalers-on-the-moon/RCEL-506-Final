@@ -32,11 +32,11 @@ This project solves that benchmarking problem through a three-part engineered so
 
 ```text
 ├── app.py                                                          # Final 3-tab Streamlit web application
-├── RCEL506_Final_Project (1).ipynb                                     # Sanitized 7-stage analytical Jupyter Notebook
+├── RCEL506_Final_Project (1).ipynb                                 # Project Jupyter Notebook
 ├── requirements.txt                                                # Python package dependencies
 ├── LSDS-8_Comprehensive_Metabolic_Panel_CMP.upload_SUBMITTED.csv   # Inspiration4 CMP dataset (NASA OSDR)
 ├── LSDS-8_Multiplex_serum.immune.EvePanel_SUBMITTED.csv            # Inspiration4 Eve Panel cytokine dataset
-├── 40798_2017_114_MOESM2_ESM.xlsx                                  # Elite terrestrial athlete metabolomics dataset
-├── RCEL506_Final_Presentation.pdf                                  # Final presentation slide deck
+├── 40798_2017_114_MOESM2_ESM.xlsx                                  # Athlete metabolomics dataset
+├── RCEL506_Final_Presentation.pptx                                 # Final presentation slide deck
 ├── OWLET_AI_Performance_Evaluation.pdf                             # One-page O.W.L.E.T.-AI job performance evaluation
 └── README.md                                                       # Executive project documentation
